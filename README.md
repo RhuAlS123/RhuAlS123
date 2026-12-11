@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:1a1a1a,100:8B0000&height=200&section=header&text=RHUAN%20PINTO&fontSize=60&fontColor=E8E8E8&fontAlignY=38&desc=FORTES%20FORTUNA%20ADIUVAT&descAlignY=58&descSize=18&animation=fadeIn" width="100%"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Cinzel&weight=700&size=22&duration=3000&pause=1000&color=C9A227&center=true&vCenter=true&width=600&lines=Veni%2C+vidi%2C+codavi.;Per+aspera+ad+astra.;Labor+omnia+vincit.;Ad+infinitum+et+ultra." alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Cinzel&weight=700&size=22&duration=3000&pause=1200&color=C9A227&center=true&vCenter=true&width=720&lines=Veni%2C+vidi%2C+codavi.;Ora+et+labora.+%E2%80%94+S.+Bento;Per+aspera+ad+astra.;Ad+maiorem+Dei+gloriam.+%E2%80%94+S.+In%C3%A1cio;Labor+omnia+vincit.;Dilige%2C+et+quod+vis+fac.+%E2%80%94+S.+Agostinho;In+hoc+signo+vinces.;Pax+et+bonum.+%E2%80%94+S.+Francisco" alt="Typing SVG" />
 
 <br/>
 
