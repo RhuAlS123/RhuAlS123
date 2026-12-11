@@ -3,13 +3,14 @@
 Profissional de TI na área de energia, desenvolvedor full-stack e estudante de segurança ofensiva. Gosto de automatizar o dia a dia da infraestrutura e de transformar problemas reais em sistemas simples de usar.
 
 - 🛠️ Trabalho com suporte e administração de TI (Windows Server, Active Directory, Microsoft 365)
-- 💻 Desenvolvo com **Python/Flask** e **React/TypeScript**
+- 💻 Desenvolvo com **Python/Flask**, **Java** e **React/TypeScript**
 - 🔐 Estudando pentest e segurança ofensiva (TryHackMe)
 - 📊 Estudando análise de dados
 
 ## Stack
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white)
 ![Flask](https://img.shields.io/badge/Flask-000000?style=flat&logo=flask&logoColor=white)
 ![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
