@@ -30,4 +30,4 @@ Profissional de TI na área de energia, desenvolvedor full-stack e estudante de 
 
 ## Contato
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rhuan-pinto-41790a1b6/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rhuan-pinto-924a91265/)
