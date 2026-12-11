@@ -14,9 +14,10 @@
 
 ## Sobre mim
 
-Profissional de TI na área de energia e desenvolvedor full-stack. Gosto de automatizar o dia a dia da infraestrutura e de transformar problemas reais em sistemas simples de usar.
+Analista de redes e automação na área de energia e desenvolvedor full-stack. Gosto de automatizar o dia a dia da infraestrutura e de transformar problemas reais em sistemas simples de usar.
 
-- 🛠️ Trabalho com suporte e administração de TI (Windows Server, Active Directory, Microsoft 365)
+- 🌐 Analista de **redes** e **automação**
+- 🛠️ Auxilio no suporte e na administração de TI (Windows Server, Active Directory, Microsoft 365)
 - 💻 Desenvolvo com **Python/Flask** e **Java**
 - 📊 Estudando análise de dados
 - 📱 Estudando Kotlin
