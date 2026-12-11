@@ -1,11 +1,11 @@
 # Olá, eu sou o Rhuan 👋
 
-Profissional de TI na área de energia, desenvolvedor full-stack e estudante de segurança ofensiva. Gosto de automatizar o dia a dia da infraestrutura e de transformar problemas reais em sistemas simples de usar.
+Profissional de TI na área de energia, e desenvolvedor full-stack. Gosto de automatizar o dia a dia da infraestrutura e de transformar problemas reais em sistemas simples de usar.
 
 - 🛠️ Trabalho com suporte e administração de TI (Windows Server, Active Directory, Microsoft 365)
 - 💻 Desenvolvo com **Python/Flask** e **Java**
-- 🔐 Estudando pentest e segurança ofensiva (TryHackMe)
 - 📊 Estudando análise de dados
+- 📱 Estudando Kotlin
 
 ## Stack
 
